@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Desired Solutions (E. D. Nzengou)
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-DS-Commercial
 """Pure renderers for every manifest in the agent-SEO surface.
 
 Each function is deterministic and framework-free — call them from a
@@ -13,6 +15,15 @@ from dataclasses import asdict
 from typing import Any
 
 from .config import AgentSEOConfig
+
+
+def _license_url(config: AgentSEOConfig) -> str:
+    """Single SPDX ids map to opensource.org; compound expressions point at LICENSING.md."""
+    if any(ch in config.license for ch in " ()") or config.license.startswith(
+        "LicenseRef-"
+    ):
+        return f"{config.repo_url}/blob/main/LICENSING.md"
+    return f"https://opensource.org/licenses/{config.license}"
 
 
 def _offers_payload(config: AgentSEOConfig) -> list[dict[str, Any]]:
@@ -88,7 +99,7 @@ def render_llms_full_txt(config: AgentSEOConfig, base_url: str) -> str:
         "description": config.service_description,
         "url": config.live_url,
         "documentation": f"{base_url}/llms-full.txt",
-        "license": f"https://opensource.org/licenses/{config.license}",
+        "license": _license_url(config),
         "provider": {
             "@type": "Organization",
             "name": config.service_name,

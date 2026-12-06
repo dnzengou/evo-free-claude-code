@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Desired Solutions (E. D. Nzengou)
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-DS-Commercial
 """EvoForge — offline processor that converts a trajectory JSONL corpus
 into a versioned SkillOpt policy file.
 

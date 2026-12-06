@@ -1,0 +1,27 @@
+# REUSE-IgnoreStart
+evo-free-claude-code
+Copyright (c) 2026 Ali Khokhar and the contributors to Free Claude Code (upstream)
+Copyright (c) 2026 Desired Solutions (E. D. Nzengou), for DS-authored additions and modifications
+
+This repository is a derivative of "Free Claude Code" by Ali Khokhar,
+https://github.com/Alishahryar1/free-claude-code, taken from the MIT-licensed
+history (last upstream commit contained here: 8ae7795, 2026-05-24; upstream's last
+MIT-licensed commit: 2113abc, 2026-09-24).
+
+The upstream MIT licence text and copyright notice are preserved in LICENSE and
+must be kept in all copies of the MIT-licensed files.
+
+Upstream later changed its licence to AGPL-3.0-only (commit 81cc4e0, 2026-09-24).
+No code from commits at or after that change is included here. See UPSTREAM-SYNC.md.
+
+Files carrying the header
+  SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-DS-Commercial
+were written by Desired Solutions and are offered under those terms (LICENSING.md).
+All other files are MIT.
+
+Third-party components keep their own licences (see pyproject.toml / uv.lock for
+Python dependencies).
+
+"Claude" and other product names mentioned are trademarks of their respective
+owners. This project is not affiliated with or endorsed by them.
+# REUSE-IgnoreEnd

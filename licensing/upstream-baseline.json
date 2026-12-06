@@ -1,0 +1,13 @@
+{
+  "upstream": "https://github.com/Alishahryar1/free-claude-code",
+  "upstream_license_before": "MIT",
+  "upstream_license_after": "AGPL-3.0-only",
+  "relicense_commit": "81cc4e0d22cce4147f97700c732a2a8f5bd5712f",
+  "relicense_commit_date_utc": "2026-09-24T23:09:33Z",
+  "last_mit_commit": "2113abc6c044280b84fc498ccbe5ad026572e5fa",
+  "last_mit_commit_date_utc": "2026-09-24T22:50:32Z",
+  "fork_snapshot_last_upstream_commit": "8ae7795961f05f425bd3e7418f85f2ccec7f4600",
+  "fork_snapshot_last_upstream_commit_date": "2026-05-24T11:10:29-07:00",
+  "policy": "UPSTREAM-SYNC.md",
+  "verified_on": "2026-12-06"
+}

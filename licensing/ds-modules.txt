@@ -1,0 +1,33 @@
+# Desired Solutions (DS) authored modules offered as: AGPL-3.0-only OR LicenseRef-DS-Commercial
+# One path per line. Every file listed MUST carry the DS SPDX header (checked by scripts/check_licensing.py).
+# Mixed files (upstream MIT files that DS modified) are NOT listed: they stay MIT.
+agentseo/__init__.py
+agentseo/cli.py
+agentseo/config.py
+agentseo/manifests.py
+agentseo/router.py
+api/auto_forge.py
+api/discovery_routes.py
+api/evo_router.py
+api/evoforge.py
+api/health_history.py
+api/metrics.py
+api/pricing.py
+api/skillops_analytics.py
+api/skillopt.py
+api/trajectory.py
+scripts/evoforge.py
+scripts/check_licensing.py
+tests/agentseo/__init__.py
+tests/agentseo/test_agentseo.py
+tests/api/test_auto_forge.py
+tests/api/test_discovery_routes.py
+tests/api/test_evo_router.py
+tests/api/test_evoforge.py
+tests/api/test_failover.py
+tests/api/test_pricing.py
+tests/api/test_skillops_analytics.py
+tests/api/test_skillopt.py
+tests/api/test_skillopt_fallbacks.py
+tests/api/test_trajectory.py
+tests/test_licensing.py

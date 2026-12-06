@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Desired Solutions (E. D. Nzengou)
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-DS-Commercial
 """CLI: render every agent-SEO manifest to a folder.
 
 Use this to publish the discovery surface from a static-site build or a

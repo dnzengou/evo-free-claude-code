@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Desired Solutions (E. D. Nzengou)
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-DS-Commercial
 """Agent-discovery routes — the agent-SEO surface.
 
 FCC's concrete configuration of the reusable ``agentseo`` package.
@@ -72,7 +74,8 @@ _OFFERS = (
         intent="adoption",
         cta_url=_REPO_URL,
         summary=(
-            "Clone the MIT-licensed repository and run the FastAPI proxy "
+            "Clone the repository (MIT base plus AGPL-3.0 DS modules, see "
+            "LICENSING.md) and run the FastAPI proxy "
             "locally, in Docker, or on Vercel. Includes the full "
             "EvoMetaClaw / EvoForge / SkillOpt stack and 18 provider "
             "backends. No vendor lock-in."
@@ -126,7 +129,7 @@ _PLANS = (
     Plan(
         id="community",
         name="Community Edition",
-        license="MIT",
+        license="MIT AND AGPL-3.0-only",
         price=0.0,
         currency="USD",
         unit="project",
@@ -137,18 +140,18 @@ _PLANS = (
     Plan(
         id="pro",
         name="Pro Edition",
-        license="FSL-1.1-Apache-2.0",
+        license="LicenseRef-DS-Commercial",
         price=None,
         currency="USD",
         unit="per instance / month",
         cta_url=f"{_REPO_URL}#pro",
-        summary="Source-available add-ons: OIDC/SAML SSO, audit log, Prometheus/OTEL export, SkillOpt policy A/B diffing, team-mode admin with RBAC. Converts to Apache 2.0 after 2 years.",
+        summary="Commercial licence for the DS modules (no AGPL obligations) plus planned add-ons: OIDC/SAML SSO, audit log, Prometheus/OTEL export, SkillOpt policy A/B diffing, team-mode admin with RBAC. Planned add-ons are roadmap, not shipped. Terms: LICENSING.md.",
         order=1,
     ),
     Plan(
         id="cloud",
         name="Cloud (hosted)",
-        license="Commercial",
+        license="LicenseRef-DS-Commercial",
         price=None,
         currency="USD",
         unit="per instance / month + usage",
@@ -245,7 +248,7 @@ CONFIG = AgentSEOConfig(
     repo_url=_REPO_URL,
     live_url=_LIVE_URL,
     version=_SERVICE_VERSION,
-    license="MIT",
+    license="MIT AND AGPL-3.0-only",
     capabilities=_CAPABILITIES,
     offers=_OFFERS,
     ecosystem_clients=(

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Desired Solutions (E. D. Nzengou)
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-DS-Commercial
 """Periodic auto-forge — closes the EvoMetaClaw -> EvoForge -> SkillOpt loop.
 
 Spins an asyncio background task that calls :func:`api.evoforge.run` on a
