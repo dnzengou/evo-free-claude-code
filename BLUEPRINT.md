@@ -359,6 +359,11 @@ All enforced in `.github/workflows/tests.yml` on push/PR to `main`/`master`:
 
 ## Changelog
 
+### v2.6.0: 2026-12-06 (open-core licensing, draft)
+- **Licensing model changed** from "MIT Community + FSL Pro" to **MIT base + AGPL-3.0-only DS modules + commercial licence** for the DS modules. See [LICENSING.md](LICENSING.md), [UPSTREAM-SYNC.md](UPSTREAM-SYNC.md), [NOTICE](NOTICE), [CLA.md](CLA.md). Draft policy, needs legal review. FSL-1.1 is kept as a documented alternative for future closed add-ons.
+- SPDX headers on DS-authored modules, `REUSE.toml`, `scripts/check_licensing.py` (+ tests) guard the split and the upstream-sync policy.
+- `/.well-known/plans.json` licence fields updated accordingly; Pro add-ons are labelled roadmap.
+
 ### v2.5.2 — 2026-11-20 (editions model + onboarding companion + FAQ)
 - **[LICENSING.md](LICENSING.md)**: comprehensive strategy guide covering five open-core / BSL / FSL / AGPL-dual / fair-code models with best-in-class references (GitLab, HashiCorp, Elastic, Sentry, n8n, Grafana, Supabase, PostHog, Cal.com, MongoDB). Ends with a concrete FCC recommendation: MIT Community + FSL-1.1 Pro + Commercial Cloud. Includes an 8-question FAQ, a pricing anchor table, and a "what not to do" section.
 - **`Plan` + `Feature` dataclasses in `agentseo`**: new types + `render_plans_json` renderer + `/.well-known/plans.json` route. The feature × edition matrix is agent-readable so LLMs helping a user pick a tier can quote the actual plan contents instead of hallucinating.

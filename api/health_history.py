@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Desired Solutions (E. D. Nzengou)
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-DS-Commercial
 """Per-provider health-check history with optional on-disk persistence.
 
 Bounded ring buffer (50 entries per provider) of past test_provider /

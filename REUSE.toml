@@ -1,0 +1,16 @@
+version = 1
+SPDX-PackageName = "evo-free-claude-code"
+
+# Default: MIT (upstream snapshot + DS edits to those files).
+[[annotations]]
+path = "**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Ali Khokhar and upstream contributors; modifications 2026 Desired Solutions"
+SPDX-License-Identifier = "MIT"
+
+# DS-authored files that cannot carry an inline header.
+[[annotations]]
+path = ["agentseo/README.md", "agentseo/example.json", "licensing/ds-modules.txt", "licensing/upstream-baseline.json", "licensing/commercial-license-template.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Desired Solutions (E. D. Nzengou)"
+SPDX-License-Identifier = "AGPL-3.0-only OR LicenseRef-DS-Commercial"

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Desired Solutions (E. D. Nzengou)
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-DS-Commercial
 from __future__ import annotations
 
 import json
@@ -145,7 +147,7 @@ def test_agents_registry_manifest_shape():
     body = r.json()
     assert body["name"] == "Free Claude Code — Anthropic-compatible model gateway"
     assert body["version"] == "2.5.2"
-    assert body["license"] == "MIT"
+    assert body["license"] == "MIT AND AGPL-3.0-only"
     cap_ids = {cap["id"] for cap in body["capabilities"]}
     assert {
         "anthropic.messages",
@@ -209,11 +211,11 @@ def test_plans_manifest_lists_community_pro_cloud():
     ids = [p["id"] for p in body["plans"]]
     assert ids == ["community", "pro", "cloud"]
     community = body["plans"][0]
-    assert community["license"] == "MIT"
+    assert community["license"] == "MIT AND AGPL-3.0-only"
     assert community["price"] == 0.0
-    # Pro is FSL-based, contact-for-pricing
+    # Pro is the DS commercial licence, contact-for-pricing
     pro = body["plans"][1]
-    assert pro["license"].startswith("FSL")
+    assert pro["license"] == "LicenseRef-DS-Commercial"
     assert pro["price"] is None
     # Aggregated-corpus policies only in Cloud — the moat lives there
     moat = next(f for f in body["features"] if f["id"] == "cloud.aggregated_policies")

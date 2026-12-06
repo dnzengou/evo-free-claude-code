@@ -1,0 +1,14 @@
+Desired Solutions Commercial License (LicenseRef-DS-Commercial)
+
+This identifier marks code that Desired Solutions offers under a separate
+written commercial licence, as an alternative to AGPL-3.0-only.
+
+THIS FILE GRANTS NO RIGHTS BY ITSELF. A commercial licence exists only once a
+written agreement has been signed by Desired Solutions and the licensee.
+
+Without such an agreement, the code is available to you under AGPL-3.0-only
+(see LICENSES/AGPL-3.0-only.txt).
+
+The draft template for that agreement is in
+licensing/commercial-license-template.md (DRAFT, needs legal review; it is not
+an offer and not final terms). See LICENSING.md for who needs it and why.

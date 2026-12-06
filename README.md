@@ -4,7 +4,7 @@
 
 Use Claude Code CLI, VS Code, JetBrains ACP, or chat bots through your own Anthropic-compatible proxy.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+[![License: MIT + AGPL-3.0](https://img.shields.io/badge/License-MIT%20%2B%20AGPL--3.0-blue.svg?style=for-the-badge)](LICENSING.md)
 [![Python 3.14](https://img.shields.io/badge/python-3.14-3776ab.svg?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json&style=for-the-badge)](https://github.com/astral-sh/uv)
 [![Tested with Pytest](https://img.shields.io/badge/testing-Pytest-00c0ff.svg?style=for-the-badge)](https://github.com/Alishahryar1/free-claude-code/actions/workflows/tests.yml)
@@ -529,4 +529,9 @@ Run them in that order before pushing. CI enforces the same checks.
 
 ## License
 
-MIT License. See [LICENSE](LICENSE) for details.
+Open core, in plain words ([LICENSING.md](LICENSING.md), draft policy, not legal advice):
+
+- **MIT** for the base derived from upstream Free Claude Code (upstream copyright kept in [LICENSE](LICENSE) and [NOTICE](NOTICE)).
+- **AGPL-3.0-only** for the Desired Solutions modules (files with an SPDX header), with a **commercial licence** available for those same modules.
+- Upstream moved to AGPL on 2026-09-24; this repo does not take upstream code from after that date ([UPSTREAM-SYNC.md](UPSTREAM-SYNC.md)).
+- Contributions: [CONTRIBUTING.md](CONTRIBUTING.md) and [CLA.md](CLA.md).
